@@ -1,0 +1,18 @@
+name = "kent-game"
+main = "worker/index.js"
+compatibility_date = "2025-05-01"
+
+[assets]
+directory = "./client/dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/ws", "/health"]
+
+[durable_objects]
+bindings = [
+  { name = "KENT_HUB", class_name = "KentHub" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["KentHub"]

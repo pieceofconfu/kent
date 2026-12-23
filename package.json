@@ -1,0 +1,19 @@
+{
+  "name": "kent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "KENT - Gerçek zamanlı 4 kişilik online kart oyunu (Cloudflare Workers + Node.js)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build",
+    "deploy:cloudflare": "npm --prefix client run build && npx wrangler deploy",
+    "dev:cloudflare": "npm --prefix client run build && npx wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.2"
+  }
+}

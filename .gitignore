@@ -1,0 +1,24 @@
+# Bağımlılıklar
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Derleme çıktıları
+client/dist/
+dist/
+
+# Cloudflare Wrangler yerel önbellek
+.wrangler/
+
+# Ortam değişkenleri
+.env
+.env.local
+.env.*.local
+client/.env
+server/.env
+
+# Günlükler ve işletim sistemi dosyaları
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
